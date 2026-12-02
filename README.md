@@ -373,6 +373,7 @@ Given the similarities between the locomotion of humanoid robots and bipedal rob
 
 | Repository | Description |
 |:-----------|:------------|
+| [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) | Bilingual robotics and embodied AI guide covering hardware, software, models, datasets, and benchmarks. |
 | [awesome-isaac-gym](https://github.com/wangcongrobot/awesome-isaac-gym) | Resources for NVIDIA Isaac Gym |
 | [Hybrid Robotics Publications](https://hybrid-robotics.berkeley.edu/publications/) | Berkeley Hybrid Robotics Lab |
 | [RL-in-Robotics](https://github.com/Skylark0924/Reinforcement-Learning-in-Robotics) | Reinforcement Learning in Robotics |
