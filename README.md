@@ -383,6 +383,7 @@ Given the similarities between the locomotion of humanoid robots and bipedal rob
 | [Awesome Robot Descriptions](https://github.com/robot-descriptions/awesome-robot-descriptions) | Robot model descriptions |
 | [awesome-legged-locomotion](https://github.com/gaiyi7788/awesome-legged-locomotion-learning) | Legged locomotion learning |
 | [awesome-humanoid-manipulation](https://github.com/Tsunami-kun/awesome-humanoid-manipulation) | Humanoid manipulation resources |
+| [VC Maps Humanoid Robot Database](https://vcmaps.com/robots) | Interactive spec & 3D scale database of 66 humanoid robots + [open CSV dataset](https://github.com/Hartmann-Capital/frontier-tech-market-maps) |
 
 <p align="right">(<a href="#contents">back to top</a>)</p>
 
